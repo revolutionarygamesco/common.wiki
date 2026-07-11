@@ -6,6 +6,10 @@
 
 Supply any variable to test if it’s a `string` or not.
 
+### Returns
+
+A type predicate for a string (`candidate is string`).
+
 ### Examples
 
 ```typescript
