@@ -10,6 +10,10 @@
 
 Supply any variable to test if it’s a `number` or not.
 
+### Returns
+
+A type predicate for a number (`candidate is number`).
+
 ### Examples
 
 ```typescript
