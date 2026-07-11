@@ -31,3 +31,8 @@ const cases: TestCase[] = [
 selectRandomElement<TestCase>(singleCase) // { n: 1, label: 'one' }
 selectRandomElement<TestCase>(cases) // Will return one of the objects in cases
 ```
+
+### See also
+
+* [shuffleArray](./shuffleArray]
+* [stockArray](./stockArray)
