@@ -1,0 +1,58 @@
+## Getting Started
+
+To install the Revolutionary Games Common Library in your project, run:
+
+```console
+npm install @revolutionarygamesco/common --save
+```
+
+You can then add methods from the library and call them like this:
+
+```typescript
+import { isString } from '@revolutionarygamesco/common'
+
+const x = 'Hello, world!'
+if (isString(x)) console.log(x)
+```
+
+## Methods
+
+### Type guards
+
+* [isNumber](./isNumber)
+* [isNumberArray](./isNumberArray)
+* [isString](./isString)
+* [isStringArray](./isStringArray)
+* [isObject](./isObject)
+* [makeArrayGuard](./makeArrayGuard)
+* [makeStringUnionGuard](./makeStringUnionGuard)
+* [makeTupleGuard](./makeTupleGuard)
+
+### Number methods
+
+* [clamp](./clamp)
+* [degreesToRadians](./degreesToRadians)
+* [radiansToDegrees](./radiansToDegrees)
+* [isWithinRange](./isWithinRange)
+
+### Randomizers
+
+* [selectRandomBetween](./selectRandomBetween)
+* [selectRandomElement](./selectRandomElement)
+* [shuffleArray](./shuffleArray)
+
+### String methods
+
+* [capitalize](./capitalize)
+* [decapitalize](./decapitalize)
+* [makeOxfordList](./makeOxfordList)
+* [makeStringUnion](./makeStringUnion)
+
+### Testing methods
+
+* [getObjectRecord](./getObjectRecord)
+* [getPrimitivesExcept](./getPrimitivesExcept)
+
+### Other methods
+
+* [stockArray](./stockArray)
