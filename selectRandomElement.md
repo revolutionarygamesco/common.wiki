@@ -6,6 +6,10 @@
 
 An array from which one element is to be randomly selected.
 
+### Returns
+
+A randomly-selected element from `arr`.
+
 ### Examples
 
 ```typescript
