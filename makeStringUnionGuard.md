@@ -15,7 +15,7 @@ A type guard that asserts that the candidate passed to it is a member of the str
 ```typescript
 import { makeStringUnion, makeStringUnionGuard } from '@revolutionarygamesco/common'
 
-const testTypes = makeStringUnion('a', 'b', 'c')
+const testTypes = ['a', 'b', 'c'] as const
 type TestType = typeof testTypes[number]
 const isTestType = makeStringUnionGuard<TestType>(testTypes)
 
