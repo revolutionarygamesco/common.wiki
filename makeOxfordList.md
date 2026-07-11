@@ -27,7 +27,3 @@ makeOxfordList(['vittles']) // 'vittles'
 makeOxfordList(['vittles', 'fresh water']) // 'vittles and fresh water'
 makeOxfordList(['vittles', 'fresh water', 'rum') // 'vittles, fresh water, and rum'
 ```
-
-### See also
-
-* [decapitalize](./decapitalize)
