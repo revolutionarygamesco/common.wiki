@@ -34,5 +34,5 @@ selectRandomElement<TestCase>(cases) // Will return one of the objects in cases
 
 ### See also
 
-* [shuffleArray](./shuffleArray]
+* [shuffleArray](./shuffleArray)
 * [stockArray](./stockArray)
