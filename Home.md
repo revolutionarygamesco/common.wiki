@@ -46,7 +46,6 @@ if (isString(x)) console.log(x)
 * [capitalize](./capitalize)
 * [decapitalize](./decapitalize)
 * [makeOxfordList](./makeOxfordList)
-* [makeStringUnion](./makeStringUnion)
 
 ### Testing methods
 
