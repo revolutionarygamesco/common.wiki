@@ -9,6 +9,10 @@
 
 Supply any variable to test if it’s an array of numbers (`number[]`) or not.
 
+### Returns
+
+A type predicate for an array of numbers (`candidate is number[]`).
+
 ### Examples
 
 ```typescript
