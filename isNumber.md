@@ -2,7 +2,7 @@
 
 
 > [!WARNING]  
-> `isNumber` returns `false` for `NaN`. _Usually_ this is even _more_ useful than a strict type check, but if you’re expecting `isNumber` to return `true` for `NaN`, this is an edge case to be aware of where we’ve optimized for how we write code for Revolutionary Games over what is strictly true to the langauge!
+> `isNumber` returns `false` for `NaN`. _Usually_ this is even _more_ useful than a strict type check, but if you’re expecting `isNumber` to return `true` for `NaN`, this is an edge case to be aware of where we’ve optimized for how we write code for Revolutionary Games over what is strictly true to the language!
 
 ### Parameters
 
