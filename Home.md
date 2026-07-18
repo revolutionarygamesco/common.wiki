@@ -37,6 +37,7 @@ if (isString(x)) console.log(x)
 
 ### Randomizers
 
+* [chance](./chance)
 * [selectRandomBetween](./selectRandomBetween)
 * [selectRandomElement](./selectRandomElement)
 * [shuffleArray](./shuffleArray)
@@ -54,4 +55,5 @@ if (isString(x)) console.log(x)
 
 ### Other methods
 
+* [dedupe](./dedupe)
 * [stockArray](./stockArray)
