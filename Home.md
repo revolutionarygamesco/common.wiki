@@ -57,4 +57,5 @@ if (isString(x)) console.log(x)
 ### Other methods
 
 * [dedupe](./dedupe)
+* [retryUntil](https://github.com/revolutionarygamesco/common/wiki/retryUntil)
 * [stockArray](./stockArray)
