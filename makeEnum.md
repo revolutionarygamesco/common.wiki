@@ -4,7 +4,7 @@
 
 #### `values: readonly string[]`
 
-The array of values to enumerate. **This must be a `const`!**
+The array of values to enumerate. **This must be declared `as const`!**
 
 ### Returns
 
@@ -26,7 +26,7 @@ import { makeEnum } from '@revolutionarygamesco/common'
 const options = ['a', 'b', 'c'] as const
 export type TestOption = typeof options[number]
 export const {
-  guard as isTestOption,
-  randomizer as selectRandomTestOption
+  guard: isTestOption,
+  randomizer: selectRandomTestOption
 } = makeEnum(options)
 ```
