@@ -57,6 +57,7 @@ if (isString(x)) console.log(x)
 ### Other methods
 
 * [dedupe](./dedupe)
+* [loadYaml](./loadYaml)
 * [makeEnum](./makeEnum)
 * [retryUntil](https://github.com/revolutionarygamesco/common/wiki/retryUntil)
 * [stockArray](./stockArray)
