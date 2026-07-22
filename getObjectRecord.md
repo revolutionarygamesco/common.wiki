@@ -16,7 +16,7 @@ Something that could be an object.
 ### Examples
 
 ```typescript
-import { getObjectRecord, isNumber, isString } from '@revolutionarygamesco/common'
+import { getObjectRecord, isNumber, isString } from '@revolutionarygamesco/common/testing'
 
 interface TestCase {
   n: number
