@@ -23,7 +23,7 @@ The list of primitives with the exceptions you requested filtered out.
 ### Examples
 
 ```typescript
-import { getPrimitivesExcept, primitives } from '@revolutionarygamesco/common'
+import { getPrimitivesExcept, primitives } from '@revolutionarygamesco/common/testing'
 
 /*
  * const primitives = [
