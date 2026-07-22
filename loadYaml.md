@@ -38,7 +38,7 @@ describe('yourFunctionThatUsesLoadYaml', () => {
 ### Examples
 
 ```typescript
-import { loadYaml } from '@revolutionarygamesco/common'
+import { loadYaml } from '@revolutionarygamesco/common/testing'
 
 const { id, name } = loadYaml<{ id: string, name: string }>('./path/to/file.yaml')
 ```
