@@ -53,11 +53,11 @@ if (isString(x)) console.log(x)
 
 * [getObjectRecord](./getObjectRecord)
 * [getPrimitivesExcept](./getPrimitivesExcept)
+* [loadYaml](./loadYaml)
 
 ### Other methods
 
 * [dedupe](./dedupe)
-* [loadYaml](./loadYaml)
 * [makeEnum](./makeEnum)
 * [retryUntil](https://github.com/revolutionarygamesco/common/wiki/retryUntil)
 * [stockArray](./stockArray)
