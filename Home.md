@@ -41,6 +41,7 @@ if (isString(x)) console.log(x)
 * [selectRandomBetween](./selectRandomBetween)
 * [selectRandomElement](./selectRandomElement)
 * [selectRandomBand](./selectRandomBand)
+* [selectRandomVariation](./selectRandomVariation)
 * [shuffleArray](./shuffleArray)
 
 ### String methods
