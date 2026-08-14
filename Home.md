@@ -19,6 +19,8 @@ if (isString(x)) console.log(x)
 
 ### Type guards
 
+* [isBoolean](./isBoolean)
+* [isBooleanArray](./isBooleanArray)
 * [isNumber](./isNumber)
 * [isNumberArray](./isNumberArray)
 * [isString](./isString)
