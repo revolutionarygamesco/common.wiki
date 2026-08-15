@@ -8,7 +8,7 @@ Supply any variable to test if it’s a `boolean` or not.
 
 ### Returns
 
-A type predicate for a number (`candidate is boolean`).
+A type predicate for a boolean (`candidate is boolean`).
 
 ### Examples
 
