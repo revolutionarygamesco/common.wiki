@@ -64,6 +64,7 @@ if (isString(x)) console.log(x)
 
 ### Other methods
 
+* [isWithinBounds](./isWithinBounds)
 * [dedupe](./dedupe)
 * [makeEnum](./makeEnum)
 * [retryUntil](https://github.com/revolutionarygamesco/common/wiki/retryUntil)
