@@ -31,6 +31,7 @@ if (isString(x)) console.log(x)
 * [isObject](./isObject)
 * [isOptionalObject](./isOptionalObject)
 * [makeArrayGuard](./makeArrayGuard)
+* [makeRecordGuard](./makeRecordGuard)
 * [makeStringUnionGuard](./makeStringUnionGuard)
 * [makeTupleGuard](./makeTupleGuard)
 
