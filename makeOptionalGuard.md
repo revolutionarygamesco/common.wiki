@@ -32,5 +32,6 @@ const isOptionalString: (
 
 * [isOptionalBoolean](./isOptionalBoolean)
 * [isOptionalDate](./isOptionalDate)
+* [isOptionalNumber](./isOptionalNumber)
 * [isOptionalObject](./isOptionalObject)
 * [isOptionalString](./isOptionalString)
