@@ -23,3 +23,7 @@ hasAll({ a: 1, b: 2 }, ['a']) // true
 hasAll({ a: 1, b: 2 }, ['a', 'b']) // true
 hasAll({ a: 1, b: 2 }, ['a', 'b', 'c']) // false
 ```
+
+### See also
+* [hasOnly](./hasOnly)
+* [hasExactly](./hasExactly)
