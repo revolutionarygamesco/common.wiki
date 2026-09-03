@@ -1,5 +1,7 @@
 **isOptionalNumber** is a [type guard](https://www.typescriptlang.org/docs/handbook/advanced-types.html) that lets Typescript know that the variable passed in is either a `number` or `undefined`.
 
+> [!NOTE]  
+> This is just a wrapper for [makeOptionalGuard](./makeOptionalGuard) with [isNumber](./isNumber).
 
 > [!WARNING]  
 > `isOptionalNumber` returns `false` for `NaN`. _Usually_ this is even _more_ useful than a strict type check, but if you’re expecting `isOptionalNumber` to return `true` for `NaN`, this is an edge case to be aware of where we’ve optimized for how we write code for Revolutionary Games over what is strictly true to the language!
