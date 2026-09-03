@@ -22,6 +22,9 @@ if (isString(x)) console.log(x)
 * [isBoolean](./isBoolean)
 * [isOptionalBoolean](./isOptionalBoolean)
 * [isBooleanArray](./isBooleanArray)
+* [isDate](./isDate)
+* [isOptionalDate](./isOptionalDate)
+* [isDateArray](./isDateArray)
 * [isNumber](./isNumber)
 * [isOptionalNumber](./isOptionalNumber)
 * [isNumberArray](./isNumberArray)
@@ -32,8 +35,11 @@ if (isString(x)) console.log(x)
 * [isOptionalObject](./isOptionalObject)
 * [makeArrayGuard](./makeArrayGuard)
 * [makeRecordGuard](./makeRecordGuard)
+* [makeOptionalGuard](./makeOptionalGuard)
 * [makeStringUnionGuard](./makeStringUnionGuard)
 * [makeTupleGuard](./makeTupleGuard)
+
+### Object property inspection methods
 
 ### Number methods
 
@@ -41,6 +47,8 @@ if (isString(x)) console.log(x)
 * [degreesToRadians](./degreesToRadians)
 * [radiansToDegrees](./radiansToDegrees)
 * [isWithinRange](./isWithinRange)
+* [parseFloatOr](./parseFloatOr)
+* [parseIntOr](./parseIntOr)
 
 ### Randomizers
 
