@@ -1,5 +1,8 @@
 **isOptionalString** is a [type guard](https://www.typescriptlang.org/docs/handbook/advanced-types.html) that lets Typescript know that the variable passed in is either a `string` or `undefined`.
 
+> [!NOTE]  
+> This is just a wrapper for [makeOptionalGuard](./makeOptionalGuard) with [isString](./isString).
+
 ### Parameters
 
 #### `candidate: unknown`
