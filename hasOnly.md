@@ -19,7 +19,7 @@ The properties to check for.
 ```typescript
 import { hasOnly } from '@revolutionarygamesco/common'
 
-hasOnly({ a: 1, b: 2 }, ['a']) // true
+hasOnly({ a: 1, b: 2 }, ['a']) // false
 hasOnly({ a: 1, b: 2 }, ['a', 'b']) // true
-hasOnly({ a: 1, b: 2 }, ['a', 'b', 'c']) // false
+hasOnly({ a: 1, b: 2 }, ['a', 'b', 'c']) // true
 ```
