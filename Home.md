@@ -41,6 +41,11 @@ if (isString(x)) console.log(x)
 
 ### Object property inspection methods
 
+* [getAllPartials](./getAllPartials)
+* [hasAll](./hasAll)
+* [hasOnly](./hasOnly)
+* [hasExactly](./hasExactly)
+
 ### Number methods
 
 * [clamp](./clamp)
