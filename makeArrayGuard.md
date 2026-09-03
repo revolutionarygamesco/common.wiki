@@ -28,5 +28,8 @@ const isStringArray: (
 
 ### See also
 
+* [isBooleanArray](./isBooleanArray)
+* [isDateArray](./isDateArray)
 * [isNumberArray](./isNumberArray)
+* [isObjectArray](./isObjectArray)
 * [isStringArray](./isStringArray)
