@@ -1,5 +1,8 @@
 **isOptionalDate** is a [type guard](https://www.typescriptlang.org/docs/handbook/advanced-types.html) that lets Typescript know that the variable passed in is either a `Date` or `undefined`.
 
+> [!NOTE]  
+> This is just a wrapper for [makeOptionalGuard](./makeOptionalGuard) with [isDate](./isDate).
+
 ### Parameters
 
 #### `candidate: unknown`
