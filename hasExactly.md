@@ -26,3 +26,7 @@ hasExactly({ a: 1, b: 2 }, ['a']) // false
 hasExactly({ a: 1, b: 2 }, ['a', 'b']) // true
 hasExactly({ a: 1, b: 2 }, ['a', 'b', 'c']) // false
 ```
+
+### See also
+* [hasAll](./hasAll)
+* [hasOnly](./hasOnly)
