@@ -36,6 +36,8 @@ if (isString(x)) console.log(x)
 * [makeArrayGuard](./makeArrayGuard)
 * [makeRecordGuard](./makeRecordGuard)
 * [makeOptionalGuard](./makeOptionalGuard)
+* [makeObjectGuard[(./makeObjectGuard)
+* [makePartialGuard](./makePartialGuard)
 * [makeStringUnionGuard](./makeStringUnionGuard)
 * [makeTupleGuard](./makeTupleGuard)
 
