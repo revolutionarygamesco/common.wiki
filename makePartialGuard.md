@@ -36,4 +36,4 @@ isExample(4) // false
 ```
 
 ### See also
-* [makePartialGuard](./makePartialGuard)
+* [makeObjectGuard](./makeObjectGuard)
