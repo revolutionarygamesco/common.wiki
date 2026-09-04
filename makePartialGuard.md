@@ -25,7 +25,7 @@ const exampleShape: GuardShape<Example> = {
   label: isOptionalString
 }
 
-donst isPartialExample: (candidate: unknown) => candidate is Partial<Example> = makePartialGuard<Example>(exampleShape)
+const isPartialExample: (candidate: unknown) => candidate is Partial<Example> = makePartialGuard<Example>(exampleShape)
 
 isPartialExample({ value: 1, label: 'Hello!' }) // true
 isPartialExample({ value: 2 }) // true
