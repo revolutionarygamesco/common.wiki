@@ -25,7 +25,7 @@ const exampleShape: GuardShape<Example> = {
   label: isOptionalString
 }
 
-donst isExample: (candidate: unknown) => candidate is Example = makeObjectGuard<Example>(exampleShape)
+const isExample: (candidate: unknown) => candidate is Example = makeObjectGuard<Example>(exampleShape)
 
 isExample({ value: 1, label: 'Hello!' }) // true
 isExample({ value: 2 }) // true
