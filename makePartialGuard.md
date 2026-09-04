@@ -30,9 +30,9 @@ donst isPartialExample: (candidate: unknown) => candidate is Partial<Example> = 
 isPartialExample({ value: 1, label: 'Hello!' }) // true
 isPartialExample({ value: 2 }) // true
 isPartialExample({}) // true
-isExample({ value: 'Hello!' }) // false
-isExample({ value: 3, label: 'Hello!', other: true }) // false
-isExample(4) // false
+isPartialExample({ value: 'Hello!' }) // false
+isPartialExample({ value: 3, label: 'Hello!', other: true }) // false
+isPartialExample(4) // false
 ```
 
 ### See also
