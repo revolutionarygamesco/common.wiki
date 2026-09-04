@@ -29,6 +29,7 @@ donst isExample: (candidate: unknown) => candidate is Example = makeObjectGuard<
 
 isExample({ value: 1, label: 'Hello!' }) // true
 isExample({ value: 2 }) // true
+isExample({}) // false
 isExample({ value: 'Hello!' }) // false
 isExample({ value: 3, label: 'Hello!', other: true }) // false
 isExample(4) // false
