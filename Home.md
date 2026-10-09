@@ -82,6 +82,7 @@ if (isString(x)) console.log(x)
 
 * [isWithinBounds](./isWithinBounds)
 * [dedupe](./dedupe)
+* [getNestedValue](./getNestedValue)
 * [makeEnum](./makeEnum)
 * [retryUntil](https://github.com/revolutionarygamesco/common/wiki/retryUntil)
 * [stockArray](./stockArray)
