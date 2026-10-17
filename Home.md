@@ -15,6 +15,11 @@ const x = 'Hello, world!'
 if (isString(x)) console.log(x)
 ```
 
+## Constants
+
+* [Alphanumeric Characters](./alphanumeric)
+* [HTTP Status Codes](./http-status-codes)
+
 ## Methods
 
 ### Type guards
