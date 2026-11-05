@@ -20,7 +20,7 @@ camelizee(['camel', 'case', 'string'] // camelCaseString
 
 ### See also
 
-* [kebabize](./kebabize]
-* [snakify](./snakify]
+* [kebabize](./kebabize)
+* [snakify](./snakify)
 * [camelizeKebab](./camelizeKebab)
 * [camelizeSnake](./camelizeSnake)
