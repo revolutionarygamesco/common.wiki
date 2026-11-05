@@ -22,5 +22,6 @@ splitKebab('kebab-case-string') // ['kebab', 'case', 'string']
 
 * [splitCamel](./splitCamel)
 * [splitSnake](./splitSnake)
+* [kebabize](./kebabize]
 * [kebabizeCamel](./kebabizeCamel)
 * [kebabizeSnake](./kebabizeSnake)
