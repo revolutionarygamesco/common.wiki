@@ -8,7 +8,7 @@ The camel-case string to split
 
 ### Returns
 
-An array of the camel case string’s individual elements.
+An array of the camel-case string’s individual elements.
 
 ### Examples
 
@@ -22,5 +22,6 @@ splitCamel('camelCaseString') // ['camel', 'Case', 'String']
 
 * [splitKebab](./splitKebab)
 * [splitSnake](./splitSnake)
+* [camelize](./camelize]
 * [camelizeKebab](./camelizeKebab)
 * [camelizeSnake](./camelizeSnake)
