@@ -18,6 +18,6 @@ camelizeKebab('hello-world') // helloWorld
 
 ### See also
 
-* [splitKebab](./splitKebab]
+* [splitKebab](./splitKebab)
 * [camelize](./camelize)
 * [camelizeSnake](./camelizeSnake)
