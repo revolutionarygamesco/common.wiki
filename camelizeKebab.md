@@ -1,4 +1,4 @@
-**camelizeKebab** turns a camel-case string into a kebab-case string.
+**camelizeKebab** turns a camel-case string into a camel-case string.
 
 #### `kebab: string`
 
