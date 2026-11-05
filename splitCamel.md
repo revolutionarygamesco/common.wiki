@@ -22,6 +22,6 @@ splitCamel('camelCaseString') // ['camel', 'Case', 'String']
 
 * [splitKebab](./splitKebab)
 * [splitSnake](./splitSnake)
-* [camelize](./camelize]
+* [camelize](./camelize)
 * [camelizeKebab](./camelizeKebab)
 * [camelizeSnake](./camelizeSnake)
