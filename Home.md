@@ -17,7 +17,7 @@ if (isString(x)) console.log(x)
 
 ## Constants
 
-* [Alphanumeric Characters](./Alphanumeric-characters)
+* [Alphanumeric characters](./Alphanumeric-characters)
 * [Time](./Time)
 
 ## Methods
