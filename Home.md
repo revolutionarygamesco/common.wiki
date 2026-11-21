@@ -73,9 +73,28 @@ if (isString(x)) console.log(x)
 
 ### String methods
 
+
 * [capitalize](./capitalize)
 * [decapitalize](./decapitalize)
+* [escapeJSONPointer](./escapeJSONPointer)
+* [interpolate](./interpolate)
 * [makeOxfordList](./makeOxfordList)
+* [splitCamel](./splitCamel)
+* [splitKebab](./splitKebab)
+* [splitSnake](./splitSnake)
+* [camelize](./camelize)
+* [camelizeKebab](./camelizeKebab)
+* [camelizeSnake](./camelizeSnake)
+* [kebabize](h./kebabize)
+* [kebabizeCamel](./kebabizeCamel)
+* [kebabizeSnake](./kebabizeSnake)
+* [snakify](./snakify)
+* [snakifyCamel](./snakifyCamel)
+* [snakifyKebab](./snakifyKebab)
+* [unescapeJSONPointer](./unescapeJSONPointer)
+
+### Time
+* [intervalToMs](./intervalToMs)
 
 ### Testing methods
 
@@ -87,7 +106,9 @@ if (isString(x)) console.log(x)
 
 * [isWithinBounds](./isWithinBounds)
 * [dedupe](./dedupe)
+* [getObjectRecord](./getObjectRecord)
 * [getNestedValue](./getNestedValue)
+* [loadYaml](./loadYaml)
 * [makeEnum](./makeEnum)
-* [retryUntil](https://github.com/revolutionarygamesco/common/wiki/retryUntil)
+* [retryUntil](./retryUntil)
 * [stockArray](./stockArray)
