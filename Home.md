@@ -17,8 +17,8 @@ if (isString(x)) console.log(x)
 
 ## Constants
 
-* [Alphanumeric Characters](./alphanumeric)
-* [HTTP Status Codes](./http-status-codes)
+* [Alphanumeric Characters](./Alphanumeric-characters)
+* [Time](./Time)
 
 ## Methods
 
