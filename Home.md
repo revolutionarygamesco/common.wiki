@@ -96,6 +96,10 @@ if (isString(x)) console.log(x)
 ### Time
 * [intervalToMs](./intervalToMs)
 
+### URLs
+- [addParams](./addParams)
+- [removeParams](./removeParams)
+
 ### Testing methods
 
 * [getObjectRecord](./getObjectRecord)
